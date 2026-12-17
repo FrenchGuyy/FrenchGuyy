@@ -1,19 +1,29 @@
-<p align="center"><img src="assets/banniere.svg" alt="Yuu : jeux gratuits, outils et impression 3D" width="100%"></p>
+<p align="center"><img src="assets/nuit.svg" alt="Yuu : un torii devant la pleine lune rose, au bord de l'eau, avec des lanternes, des lys araignées et un renard" width="100%"></p>
 
-<p align="center">
-<a href="https://brumeria.noxrynstudio.com/brumeria.html"><img src="assets/brumeria.webp" alt="Brumeria : un chasseur, des monstres et de la brume sans fin. Jouer à Brumeria" width="262"></a>
-<a href="https://noxryn-studio.github.io/Undercovers/"><img src="assets/undercover.webp" alt="Undercover : un mot commun, un infiltré. À qui fais-tu confiance ? Jouer à Undercover" width="262"></a>
-<a href="https://frenchguyy.github.io/printhub-web/"><img src="assets/printhub.svg" alt="PrintHub : mes impressions 3D, couche après couche. Ouvrir PrintHub" width="262"></a>
-</p>
+## Yuu ici.
 
-<!-- monstre:debut -->
-<p align="center"><a href="https://brumeria.noxrynstudio.com/brumeria.html"><img src="assets/monstres/boss_neant.webp" alt="Boss du jour : Seigneur du Néant. Abats-le, si tu peux. Trois heures plus tard, il revient." width="100%"></a></p>
-<!-- monstre:fin -->
+<img src="assets/orbite.svg" width="20" alt=""> **Je fais des jeux gratuits**
 
-<!-- nouveautes:debut -->
-- **Brumeria 78.9** (11 déc. 2026) : Chroniques de la Brume et Saisons
-- **Undercover 2.27** (4 déc. 2026) : Défis du tour
-- **PrintHub** : mis à jour le 14 déc. 2026
-<!-- nouveautes:fin -->
+<img src="assets/orbite.svg" width="20" alt=""> **J'imprime des trucs en 3D**
 
-<p align="center"><a href="https://github.com/Noxryn-Studio">Noxryn Studio</a> · <a href="https://github.com/FrenchGuyy/lavender-ash-yasb">Lavender Ash, thème pour YASB</a></p>
+<img src="assets/orbite.svg" width="20" alt=""> **Je passe plus de temps à décorer mon bureau qu'à m'en servir**
+
+<a href="https://github.com/FrenchGuyy"><img src="assets/b-suivre.svg" height="30" alt="Suis-moi"></a> <a href="https://github.com/FrenchGuyy?tab=repositories"><img src="assets/b-depots.svg" height="30" alt="Mes dépôts"></a> <a href="https://github.com/Noxryn-Studio"><img src="assets/b-studio.svg" height="30" alt="Noxryn Studio"></a>
+
+---
+
+<img src="assets/lune.svg" width="46" alt="">
+
+> encore une partie et je vais dormir. il est 4 h.
+
+> si ça n'existe pas, je l'imprime
+
+> je commence un projet pour éviter d'en finir un autre
+
+> mon profil a changé trois fois de couleur aujourd'hui. celle-là, c'est la bonne. promis.
+
+---
+
+<p align="center"><img src="assets/perso-renard.svg" alt="Un personnage aux cheveux longs, en kimono, qui porte un masque de renard, dessiné en caractères, et qui part en poussière" width="620"></p>
+
+<p align="center"><sub><a href="https://brumeria.noxrynstudio.com/brumeria.html">Brumeria</a> · <a href="https://noxryn-studio.github.io/Undercovers/">Undercover</a> · <a href="https://frenchguyy.github.io/printhub-web/">PrintHub</a> · <a href="https://github.com/FrenchGuyy/lavender-ash-yasb">Lavender Ash</a></sub></p>
