@@ -1,0 +1,77 @@
+[
+ {
+  "fichier": "boss_zb0",
+  "nom": "Grand-Père Ronce",
+  "phrase": "Il dort depuis mille ans. Au réveil, il est d'humeur épineuse."
+ },
+ {
+  "fichier": "boss_zb1",
+  "nom": "Colosse de Givre",
+  "phrase": "Son cœur est un flocon qui ne fond jamais."
+ },
+ {
+  "fichier": "boss_zb2",
+  "nom": "Titan de Magma",
+  "phrase": "Quand il se met en colère, la terre tremble jusqu'à la mer."
+ },
+ {
+  "fichier": "boss_zb3",
+  "nom": "Léviathan des Récifs",
+  "phrase": "Il croit que les chasseurs sont des étoiles tombées du ciel."
+ },
+ {
+  "fichier": "boss_zb4",
+  "nom": "Seigneur de la Brume",
+  "phrase": "Il n'est pas né : il s'est réveillé."
+ },
+ {
+  "fichier": "boss_zb5",
+  "nom": "Mère des Marais",
+  "phrase": "Tous les crapauds sont ses enfants. Et tu viens d'en écraser un."
+ },
+ {
+  "fichier": "boss_zb6",
+  "nom": "Sphinx des Sables",
+  "phrase": "Il pose toujours une énigme. Il n'attend jamais la réponse."
+ },
+ {
+  "fichier": "boss_zb7",
+  "nom": "Colosse d'Acier",
+  "phrase": "On l'a construit pour la paix. Il a gardé les plans de guerre."
+ },
+ {
+  "fichier": "boss_zb8",
+  "nom": "Reine Sucrée",
+  "phrase": "Elle offre toujours un dessert. C'est toi, le dessert."
+ },
+ {
+  "fichier": "boss_zb9",
+  "nom": "Dévoreur d'Étoiles",
+  "phrase": "Compte les étoiles ce soir. Il en manque une."
+ },
+ {
+  "fichier": "boss_dragonf",
+  "nom": "Dragon Fantôme",
+  "phrase": "Mort depuis mille ans. Il n'a rien remarqué."
+ },
+ {
+  "fichier": "boss_colosse",
+  "nom": "Sentinelle Runique",
+  "phrase": "Ses runes s'allument quand tu t'approches trop."
+ },
+ {
+  "fichier": "boss_seigneur",
+  "nom": "Monarque Voilé",
+  "phrase": "Personne n'a vu son visage deux fois."
+ },
+ {
+  "fichier": "boss_arbrem",
+  "nom": "Arbre Maudit",
+  "phrase": "Ses racines ont poussé vers toi cette nuit."
+ },
+ {
+  "fichier": "boss_neant",
+  "nom": "Seigneur du Néant",
+  "phrase": "Abats-le, si tu peux. Trois heures plus tard, il revient."
+ }
+]
