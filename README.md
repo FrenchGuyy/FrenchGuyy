@@ -8,7 +8,7 @@
 
 <img src="assets/i-bureau.svg" width="22" alt=""> **Je passe plus de temps à décorer mon bureau qu'à m'en servir**
 
-<a href="https://github.com/FrenchGuyy"><img src="assets/b-suivre.svg" height="30" alt="Suis-moi"></a> <a href="https://github.com/FrenchGuyy?tab=repositories"><img src="assets/b-depots.svg" height="30" alt="Mes dépôts"></a> <a href="https://github.com/Noxryn-Studio"><img src="assets/b-studio.svg" height="30" alt="Noxryn Studio"></a>
+<a href="https://github.com/FrenchGuyy"><img src="assets/btn-suivre.svg" height="30" alt="Suis-moi"></a> <a href="https://github.com/FrenchGuyy?tab=repositories"><img src="assets/btn-depots.svg" height="30" alt="Mes dépôts"></a> <a href="https://github.com/Noxryn-Studio"><img src="assets/btn-studio.svg" height="30" alt="Noxryn Studio"></a>
 
 ---
 
